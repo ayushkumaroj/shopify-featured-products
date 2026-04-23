@@ -17,9 +17,8 @@ This demo therefore replicates the Polaris design system using matching CSS cust
 
 ## 🔗 Live Demo
 
-[View Live on Vercel](https://your-vercel-url.vercel.app)
+[View Live on Vercel](https://shopify-featured-products-s3r3.vercel.app/)
 
-> Replace this URL after deploying to Vercel.
 
 ---
 
